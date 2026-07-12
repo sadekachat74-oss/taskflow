@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Gestion des tâches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h1>TaskFlow</h1>
+
+        <nav>
+            <a href="#">🏠 Dashboard</a>
+            <a href="#">📝 Mes tâches</a>
+            <a href="#">📅 Calendrier</a>
+            <a href="#">⚙️ Paramètres</a>
+        </nav>
+
+        <button id="themeBtn">
+            🌙 Mode nuit
+        </button>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <header>
+            <h2>Bonjour 👋</h2>
+            <p>Gérez vos tâches facilement</p>
+        </header>
+
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total</h3>
+                <span id="totalTasks">0</span>
+            </div>
+
+            <div class="card">
+                <h3>Terminées</h3>
+                <span id="doneTasks">0</span>
+            </div>
+
+            <div class="card">
+                <h3>En cours</h3>
+                <span id="progressTasks">0</span>
+            </div>
+
+        </section>
+
+
+        <!-- Add Task -->
+
+        <section class="add-task">
+
+            <input 
+            type="text" 
+            id="taskInput"
+            placeholder="Ajouter une nouvelle tâche">
+
+            <button id="addBtn">
+                Ajouter
+            </button>
+
+        </section>
+
+
+        <!-- Tasks List -->
+
+        <section>
+
+            <h2>Mes tâches</h2>
+
+            <div id="taskList">
+
+                <!-- Les tâches apparaissent ici -->
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+<!-- Mobile Navigation -->
+
+<div class="mobile-nav">
+
+    <a href="#">🏠</a>
+    <a href="#">📋</a>
+
+    <button id="mobileAdd">
+        +
+    </button>
+
+    <a href="#">📅</a>
+    <a href="#">⚙️</a>
+
+</div>
+
+</body>
+</html>
